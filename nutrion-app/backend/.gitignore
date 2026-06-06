@@ -1,0 +1,21 @@
+# backend/.gitignore
+
+# Virtual environment — never commit this (huge + machine-specific)
+venv/
+
+# Environment variables — never commit this (contains secrets)
+.env
+
+# Python cache files — auto-generated, not needed
+__pycache__/
+*.pyc
+*.pyo
+
+# Model file — large binary, handle separately
+*.pkl
+
+# VS Code settings
+.vscode/
+
+# macOS
+.DS_Store

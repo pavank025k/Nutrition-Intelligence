@@ -1,0 +1,162 @@
+{
+  "user_001": {
+    "user_id": "user_001",
+    "first_seen": "2026-04-19T17:49:58.842240",
+    "last_seen": "2026-04-19T17:49:58.842240",
+    "total_requests": 1,
+    "profile": {
+      "activity_level": "medium",
+      "sugar_intake": "low"
+    },
+    "history": [
+      {
+        "timestamp": "2026-04-19T17:49:58.842240",
+        "diet_type": "high_fiber",
+        "confidence": 0.8522,
+        "bifidobacteria": 0.65,
+        "firmicutes": 0.4,
+        "activity_level": "medium",
+        "sugar_intake": "low"
+      }
+    ],
+    "diet_counts": {
+      "high_fiber": 1
+    }
+  },
+  "kp": {
+    "user_id": "kp",
+    "first_seen": "2026-04-19T18:09:20.683280",
+    "last_seen": "2026-04-19T18:17:48.992664",
+    "total_requests": 7,
+    "profile": {
+      "activity_level": "low",
+      "sugar_intake": "low"
+    },
+    "history": [
+      {
+        "timestamp": "2026-04-19T18:09:20.683280",
+        "diet_type": "balanced",
+        "confidence": 0.9561,
+        "bifidobacteria": 0.33,
+        "firmicutes": 0.65,
+        "activity_level": "high",
+        "sugar_intake": "medium"
+      },
+      {
+        "timestamp": "2026-04-19T18:15:37.171396",
+        "diet_type": "balanced",
+        "confidence": 0.8868,
+        "bifidobacteria": 0.5,
+        "firmicutes": 0.5,
+        "activity_level": "high",
+        "sugar_intake": "medium"
+      },
+      {
+        "timestamp": "2026-04-19T18:16:47.437750",
+        "diet_type": "balanced",
+        "confidence": 0.8524,
+        "bifidobacteria": 0.72,
+        "firmicutes": 0.72,
+        "activity_level": "low",
+        "sugar_intake": "low"
+      },
+      {
+        "timestamp": "2026-04-19T18:17:02.579874",
+        "diet_type": "balanced",
+        "confidence": 0.8524,
+        "bifidobacteria": 0.72,
+        "firmicutes": 0.72,
+        "activity_level": "low",
+        "sugar_intake": "low"
+      },
+      {
+        "timestamp": "2026-04-19T18:17:10.949900",
+        "diet_type": "balanced",
+        "confidence": 0.8739,
+        "bifidobacteria": 0.72,
+        "firmicutes": 0.13,
+        "activity_level": "low",
+        "sugar_intake": "low"
+      },
+      {
+        "timestamp": "2026-04-19T18:17:24.323932",
+        "diet_type": "balanced",
+        "confidence": 0.5185,
+        "bifidobacteria": 0.06,
+        "firmicutes": 0.13,
+        "activity_level": "low",
+        "sugar_intake": "low"
+      },
+      {
+        "timestamp": "2026-04-19T18:17:48.992664",
+        "diet_type": "balanced",
+        "confidence": 0.7594,
+        "bifidobacteria": 0.93,
+        "firmicutes": 0.13,
+        "activity_level": "low",
+        "sugar_intake": "low"
+      }
+    ],
+    "diet_counts": {
+      "balanced": 7
+    }
+  },
+  "pavan": {
+    "user_id": "pavan",
+    "first_seen": "2026-04-19T18:24:40.069364",
+    "last_seen": "2026-04-19T18:25:02.788701",
+    "total_requests": 2,
+    "profile": {
+      "activity_level": "high",
+      "sugar_intake": "high"
+    },
+    "history": [
+      {
+        "timestamp": "2026-04-19T18:24:40.069364",
+        "diet_type": "balanced",
+        "confidence": 0.7571,
+        "bifidobacteria": 0.5,
+        "firmicutes": 0.79,
+        "activity_level": "high",
+        "sugar_intake": "high"
+      },
+      {
+        "timestamp": "2026-04-19T18:25:02.788701",
+        "diet_type": "low_sugar",
+        "confidence": 0.4853,
+        "bifidobacteria": 0.04,
+        "firmicutes": 0.15,
+        "activity_level": "high",
+        "sugar_intake": "high"
+      }
+    ],
+    "diet_counts": {
+      "balanced": 1,
+      "low_sugar": 1
+    }
+  },
+  "kavya": {
+    "user_id": "kavya",
+    "first_seen": "2026-04-19T18:27:53.486174",
+    "last_seen": "2026-04-19T18:27:53.486174",
+    "total_requests": 1,
+    "profile": {
+      "activity_level": "medium",
+      "sugar_intake": "high"
+    },
+    "history": [
+      {
+        "timestamp": "2026-04-19T18:27:53.486174",
+        "diet_type": "balanced",
+        "confidence": 0.8152,
+        "bifidobacteria": 0.5,
+        "firmicutes": 0.5,
+        "activity_level": "medium",
+        "sugar_intake": "high"
+      }
+    ],
+    "diet_counts": {
+      "balanced": 1
+    }
+  }
+}
