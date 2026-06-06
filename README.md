@@ -1,4 +1,4 @@
-# 🥗 NutriAI – Personalized Nutrition Recommendation Platform
+# 🥗 Nutrition-Intelligence – Personalized Nutrition Recommendation Platform
 
 ## 📖 Overview
 
