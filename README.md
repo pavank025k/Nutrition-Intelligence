@@ -56,7 +56,7 @@ NutriAI is an AI-powered nutrition recommendation platform that helps users rece
 **Korra Pavan**
 
 - GitHub: https://github.com/pavank025k
-- LinkedIn: https://linkedin.com/in/pavankorra
+
 
 ## 📜 License
 
